@@ -1,0 +1,1 @@
+{"name":"cup","bpm":60,"beatsPerBar":1,"bars":10,"loop":false,"seconds":10,"loopStart":0,"loopEnd":10,"pad":0,"samples":480000,"sampleRate":48000,"tail":3,"stems":{"full":"cup_full.mp3"},"chords":[[0,"D"],[2.1,"G"],[3.5,"A7"],[5.35,"D"],[6.15,"A7"],[7.8,"D"]],"motif":[62,69,70,67,69,65,64,61,62],"meta":{}}

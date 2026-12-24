@@ -1,0 +1,1 @@
+{"name":"victory","bpm":72,"beatsPerBar":3,"bars":10,"loop":false,"seconds":25,"loopStart":0,"loopEnd":25,"pad":0,"samples":1200000,"sampleRate":48000,"tail":6,"stems":{"full":"victory_full.mp3"},"chords":[[0,"D"],[3,"G"],[6,"A7"],[9,"D"],[12,"Bm"],[15,"G"],[18,"Em"],[21,"Gm"],[24,"D"],[27,"D"]],"motif":[62,69,70,67,69,65,64,61,62],"meta":{}}

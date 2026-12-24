@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf8><base href="../"><style>body{margin:0;background:#000;overflow:hidden}canvas{width:100vw;height:100vh;display:block}</style><canvas id=c></canvas>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type=module>
+import {THREE,Gfx,loadFigure,figureMaterial,shellGeometry,U} from '../src/gfx.js'; import {World} from '../src/world.js';
+const q=new URLSearchParams(location.search), g=new Gfx(document.getElementById('c')); g.auto=false; const w=new World(g); if(q.get('red')) w.setMood(1,0); if(q.get('dawn')) w.setMood(0,1);
+const sa=await loadFigure('santa'), he=await loadFigure('hero'); const mk=(ge,x,z,ry,o,sh)=>{ const m=new THREE.Mesh(ge,figureMaterial(o)); m.position.set(x,0,z); m.rotation.y=ry; m.castShadow=m.receiveShadow=true; g.scene.add(m); if(sh){ const f=new THREE.Mesh(shellGeometry(ge,sh),figureMaterial({...o,shells:1})); f.position.copy(m.position); f.rotation.copy(m.rotation); f.receiveShadow=true; g.scene.add(f);} return m; };
+mk(sa,0,0,+(q.get('sy')||Math.PI),{},14); mk(he,+(q.get('hx')||-.6),-4.2,+(q.get('hy')||0),{detail:2.4});
+const v=(q.get('cam')||'1.2,1.9,-8.2,0,1.7,0').split(',').map(Number); g.cam.position.set(v[0],v[1],v[2]); g.cam.lookAt(v[3],v[4],v[5]); if(q.get('fov')){g.cam.fov=+q.get('fov');g.cam.updateProjectionMatrix();}
+for(let i=0;i<5;i++) w.stamp(-1+i*.5,-5+i*.3,.14,.26,0,1,.7); w.stamp(3,-2,1.6,1.6,0,1,1,.8);
+let t=0; function f(){ t+=1/60; U.time.value=t; w.update(1/60,new THREE.Vector3(0,0,-2)); g.render(); window.info={calls:g.r.info.render.calls,tris:g.r.info.render.triangles}; requestAnimationFrame(f);} f(); window.ready=1;
+</script>

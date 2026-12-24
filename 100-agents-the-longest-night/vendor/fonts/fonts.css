@@ -1,0 +1,28 @@
+/* The faces of the game.
+   LN Display  --f-display  blackletter: title, boss name, one to three words, Upper+lowercase, never small
+   LN Text     --f-text     old printed serif: sentences, menu entries, subtitles (italic = he is speaking)
+   LN Caps     --f-caps     its small capitals: labels and buttons, letter-spacing .06em to .14em
+   LN Small    --f-small    clear serif with straight figures: anything under 19px, and all numbers
+   LN Hand     --f-hand     quill hand: the List, letters
+   Each family's licence lies beside its files. */
+@font-face { font-family: "LN Display"; font-weight: 400 600; font-style: normal; font-display: block; src: url("grenze-gotisch/grenze-gotisch-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "LN Display"; font-weight: 700 900; font-style: normal; font-display: block; src: url("grenze-gotisch/grenze-gotisch-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "LN Text"; font-weight: 400; font-style: normal; font-display: block; src: url("im-fell-english/im-fell-english-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "LN Text"; font-weight: 400; font-style: italic; font-display: block; src: url("im-fell-english/im-fell-english-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "LN Caps"; font-weight: 400; font-style: normal; font-display: block; src: url("im-fell-great-primer-sc/im-fell-great-primer-sc-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "LN Small"; font-weight: 400 600; font-style: normal; font-display: block; src: url("eb-garamond/eb-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "LN Small"; font-weight: 400 600; font-style: italic; font-display: block; src: url("eb-garamond/eb-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "LN Hand"; font-weight: 400; font-style: normal; font-display: block; src: url("jim-nightshade/jim-nightshade-latin-400-normal.woff2") format("woff2"); }
+
+:root {
+  --f-display: "LN Display", "Old English Text MT", Georgia, serif;
+  --f-text: "LN Text", Georgia, serif;
+  --f-caps: "LN Caps", "LN Text", Georgia, serif;
+  --f-small: "LN Small", Georgia, serif;
+  --f-hand: "LN Hand", "LN Text", cursive;
+  --font-display: var(--f-display);
+  --font-text: var(--f-text);
+  --font-caps: var(--f-caps);
+  --font-small: var(--f-small);
+  --font-hand: var(--f-hand);
+}

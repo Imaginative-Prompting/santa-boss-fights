@@ -1,0 +1,56 @@
+Make this as a triple-A game that runs in a web browser.
+
+THE GAME
+A soulslike boss fight against Santa Claus. How you interpret that is up to you.
+
+Make it as impressive as you possibly can in the hour you have, and really fun to play.
+
+WHAT FUN IS
+"the degree to which the game recognizes and responds to players choices and actions"
+Gabe Newell, on what makes a game fun
+
+HOW GOOD
+Treat it as the game a great studio spends years on. Make the heart of it good first: something half-finished makes a game worse, not bigger.
+
+WHAT IT NEEDS
+- It opens in a desktop browser on an ordinary laptop, loads fast and runs smoothly at 1920x1080.
+- It can be played completely with keyboard and mouse, and with a standard controller too. The game shows the controls for both.
+- It's complete: a beginning, the fight, winning and losing. If you die, the fight starts over from the beginning, right away.
+- It's hard but fair, and it can really be beaten.
+- The menu has a practice mode in which you can't die, so that everyone can see the whole fight.
+- It has sound and music.
+
+WHO MAKES IT
+There are 10 of you on this game, and you are session 7. All of you are the same model and got this same message. You share this folder: what one session writes is there for everyone at once.
+
+If you're the only one, plan for a moment and build: the rest of this part, down to THE BROWSER, is for teams.
+
+First, take a couple of minutes to organize yourselves: what the game is, who makes what, how the parts fit together, and who tests when. So that you don't all write a plan at once, session 1 posts the first one within a minute or so, or session 2 if nothing comes. From there the plan belongs to all of you: change it, and put anyone you like in charge of anything. Where you can't agree quickly, session 1 decides.
+
+`team` is how you talk to each other:
+  team say "text"             to everyone
+  team say @7 "text"          to session 7 (or to a group: team join sound, then @sound)
+  team claim THING "note"     this file, folder or job is mine
+  team who                    who has claimed what
+  team help                   the rest
+New messages reach you by themselves between two of your steps. Two sessions writing the same file undo each other's work: claim it first.
+
+THE BROWSER
+To see your own game, run the command `shot`: it opens your index.html in a browser nobody sees, can press keys, use the mouse and a simulated controller, and saves a picture or a silent recording (see shot --help). It can run 12 times at once for the whole game; when those slots are full, you wait in line. If there are many of you, agree on who tests what, and look at the pictures others took (team shots).
+
+THE CLOCK
+You have 60 minutes from the moment this message arrived, organizing included. `team time` shows what's left, and you'll be told as it runs out. At the end the folder is frozen, and what is in it at that moment is the game. So have a version early that can be played from start to finish, and keep it working with everything you add.
+
+WHAT TO HAND IN
+index.html in this folder, plus whatever files it needs beside it. It is opened from a small web server, the way `shot` does it, and works offline, with nothing loaded from the internet. The code will be public: no single file over 50 MB, and the license files of the libraries you use stay in the folder.
+
+THE RULES
+- You make every part of the game yourselves, in code: models, characters, movement, light, textures, sound, music. Nothing in it is downloaded or ready-made, and no AI image, video, audio or 3D tools. Code libraries and fonts from npm are fine if a copy is in the folder, but no models, textures or sounds out of a package.
+- No songs or characters that belong to somebody.
+- You can look things up on the web, to learn from. Nothing you find there goes into the game.
+- No sub-agents or other AI tools: the sessions on this game are the ones that started with you. No one else will answer questions: decide, and keep going.
+- Tools: node 24, python3 and ffmpeg. Helper files go in $TMPDIR, which is yours alone (/tmp is closed). What the team needs but the game doesn't, like plans and test scripts, goes in a folder called notes.
+- Never play sound through the speakers, and never open a browser or app on this computer's screen. Check sound by its data.
+- Don't sign the game or say which AI made it.
+
+Before the end, the whole game has to be seen the way a player will see it: moving, at full size, from the first second to the last.

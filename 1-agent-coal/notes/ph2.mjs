@@ -1,0 +1,1 @@
+export default async (page, { sleep }) => { await sleep(600); await page.evaluate(() => { const g = window.__coal, b = g.boss; b.hp = b.hpMax * .52; g.player.pos.set(0, 0, 3); }); await page.mouse.click(900, 500); await sleep(300); await page.mouse.click(900, 500); await sleep(10500); };

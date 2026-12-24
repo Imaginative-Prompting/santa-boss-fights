@@ -1,0 +1,1 @@
+{"name":"death","bpm":72,"beatsPerBar":3,"bars":6,"loop":false,"seconds":15,"loopStart":0,"loopEnd":15,"pad":0,"samples":720000,"sampleRate":48000,"tail":3.5,"stems":{"full":"death_full.mp3"},"chords":[[0,"Dm"],[2,"Dm"]],"motif":[62,69,70,67,69,65,64,61,62],"meta":{}}

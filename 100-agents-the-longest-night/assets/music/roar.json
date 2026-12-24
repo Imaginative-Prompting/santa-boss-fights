@@ -1,0 +1,1 @@
+{"name":"roar","bpm":60,"beatsPerBar":1,"bars":3,"loop":false,"seconds":3,"loopStart":0,"loopEnd":3,"pad":0,"samples":144000,"sampleRate":48000,"tail":4,"stems":{"full":"roar_full.mp3"},"chords":[[0,"Dm"]],"motif":[62,69,70,67,69,65,64,61,62],"meta":{}}

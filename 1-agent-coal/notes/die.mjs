@@ -1,0 +1,1 @@
+export default async (page, { sleep }) => { await sleep(600); await page.evaluate(() => { const g = window.__coal; g.player.hp = 4; g.player.pos.set(0, 0, 2); g.boss.start('sweepR'); g.boss.delay = 0; }); await sleep(8200); console.log(await page.evaluate(() => JSON.stringify([window.__coal.mode, window.__coal.tries, window.__coal.player.hp, window.__coal.boss.an]))); };
