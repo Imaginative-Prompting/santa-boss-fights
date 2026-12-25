@@ -4,6 +4,8 @@ Claude Opus 5.6 got the same prompt three times, and one hour each time: make a 
 
 **[Play all three, and see them side by side](https://imaginativeprompting.com/santa/)**
 
+The video about it: [Watch it on YouTube](https://www.youtube.com/watch?v=sP_5IYKaXl0).
+
 An agent is the AI working on its own: it writes the code, runs the game, looks at it, and fixes what's wrong. Every agent here was a separate Claude Opus 5.6 at its highest effort setting, max. The hundred and the ten shared one folder and one group chat, and decided themselves who does what. Everything in the games is made in code: models, movement, light, textures, sound, music, and Santa's voice.
 
 | | [The Longest Night](100-agents-the-longest-night/) | [Old Nick](10-agents-old-nick/) | [Coal](1-agent-coal/) |
